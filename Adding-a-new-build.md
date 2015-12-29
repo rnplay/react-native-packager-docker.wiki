@@ -4,7 +4,11 @@ Login to the server: ssh app@hetzner.rnplay.org
 
 # Update package.json dependencies
 
-Update these dependencies in this repo as needed. For example, updated versions of native modules. Then run
+Update these dependencies in this repo as needed. For example, updated versions of native modules.
+
+Make sure these dependencies are *the same* as in the RNPlayNative app package.json.
+
+Then run
 
 ```
 sudo ./build -v 0.17.0
