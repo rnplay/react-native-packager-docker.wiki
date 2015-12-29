@@ -5,6 +5,7 @@
 * Run the build script on the server as root, to create a docker image
 * Add the docker image to rnplay-web docker config
 * Use docker-compose to start/stop/restart the packager container
+* Packager should be available at its container name URL, i.e.: packager0170.rnplay.org
 
 # Login
 
